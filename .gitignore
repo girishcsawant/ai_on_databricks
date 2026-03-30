@@ -1,0 +1,4 @@
+.venv_ai
+.vscode
+.databricks
+__pycache__
