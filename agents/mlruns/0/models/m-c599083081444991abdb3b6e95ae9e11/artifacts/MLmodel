@@ -1,4 +1,4 @@
-artifact_path: /Users/girishsawant/repos/ai_on_databricks/agents/mlruns/0/models/m-9059c4c7ff5d4c0ba5bcbcbcac4a34f5/artifacts
+artifact_path: /Users/girishsawant/repos/ai_on_databricks/agents/mlruns/0/models/m-c599083081444991abdb3b6e95ae9e11/artifacts
 env_vars:
 - DATABRICKS_HOST
 flavors:
@@ -16,9 +16,9 @@ is_signature_from_type_hint: false
 metadata:
   task: agent/v1/responses
 mlflow_version: 3.10.1
-model_id: m-9059c4c7ff5d4c0ba5bcbcbcac4a34f5
+model_id: m-c599083081444991abdb3b6e95ae9e11
 model_size_bytes: 2217
-model_uuid: m-9059c4c7ff5d4c0ba5bcbcbcac4a34f5
+model_uuid: m-c599083081444991abdb3b6e95ae9e11
 prompts: null
 resources:
   api_version: '1'
@@ -27,7 +27,7 @@ resources:
     - name: data_and_analaytics_bronze_catalog.data_engineering.add_numbers_sql
     - name: data_and_analaytics_bronze_catalog.data_engineering.multiply_numbers_sql
     - name: data_and_analaytics_bronze_catalog.data_engineering.substract_numbers_sql
-run_id: 16f05117522e4f328fb3ce3c9029d333
+run_id: 1510c13f60f64055a6a79874420d1397
 saved_input_example_info:
   artifact_path: input_example.json
   serving_input_path: serving_input_example.json
@@ -80,4 +80,4 @@ signature:
     "required": false}}, "required": true}]'
   params: null
 type_hint_from_example: false
-utc_time_created: '2026-03-30 20:12:22.109149'
+utc_time_created: '2026-03-31 19:39:02.450738'
